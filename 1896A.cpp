@@ -16,6 +16,14 @@ int main(){
             cin >> arr[i];
         }
 
+        if (arr[0] == 1){
+            cout << "YES";
+        }
+        else {
+            cout << "NO";
+        }
+
+        cout << endl;
 
     }
 }
